@@ -186,3 +186,5 @@ export JAVA_HOME=/usr/lib/jvm/java-8-oracle
 slave1
 slave2
 ```
+
+That's it! You've setup the cluster for Hadoop to run on. In the next page, we will discuss how to test and run codes on the cluster.
